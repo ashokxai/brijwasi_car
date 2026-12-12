@@ -1,26 +1,69 @@
+
 {
   "project_info": {
-    "project_number": "YOUR_PROJECT_NUMBER",
-    "project_id": "YOUR_PROJECT_ID",
-    "storage_bucket": "YOUR_PROJECT_ID.firebasestorage.app"
+    "project_number": "113559261780",
+    "project_id": "brijwasi-car-prod",
+    "storage_bucket": "brijwasi-car-prod.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:YOUR_PROJECT_NUMBER:android:YOUR_APP_ID",
+        "mobilesdk_app_id": "1:113559261780:android:b97f97d39f5d32a15653c1",
         "android_client_info": {
           "package_name": "com.dtcarbazaar.dt_car_bazaar"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "113559261780-10a77bgapk4cok23i9kgt3gf99pjfvp0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.dtcarbazaar.dt_car_bazaar",
+            "certificate_hash": "f788412c1ab7c7c3d0b3d5f148a87492f5155c32"
+          }
+        },
+        {
+          "client_id": "113559261780-6jnjugp8fq6ungpfbfs68snht64951ij.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.dtcarbazaar.dt_car_bazaar",
+            "certificate_hash": "58522b2a121337e255b001a23314f69855d644d5"
+          }
+        },
+        {
+          "client_id": "113559261780-b1pta31be0cqkifsghbsnk6t3mpsv7q8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.dtcarbazaar.dt_car_bazaar",
+            "certificate_hash": "0f2ba1f5274d6c5d54752041b2a1b2965a473761"
+          }
+        },
+        {
+          "client_id": "113559261780-e52472geh3svgnuvnrk7llor3sol7uh5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.dtcarbazaar.dt_car_bazaar",
+            "certificate_hash": "7df97e66d5dd4b551585e1d8c624ae650c3fa53b"
+          }
+        },
+        {
+          "client_id": "113559261780-i85m0penu6urb8ostlgmlgorcervs6bi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
-          "current_key": "YOUR_ANDROID_API_KEY"
+          "current_key": "AIzaSyBJ_GJDMZAmL5HcK0r4cfyEA2nrPEuMZc8"
         }
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "113559261780-i85m0penu6urb8ostlgmlgorcervs6bi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }
